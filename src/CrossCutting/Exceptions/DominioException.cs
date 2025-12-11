@@ -1,4 +1,3 @@
-using System;
 using System.Runtime.Serialization;
 
 namespace b00kies.src.CrossCutting.Exceptions

@@ -1,19 +1,19 @@
 using b00kies.src.CrossCutting.Exceptions;
 
-namespace b00kies.src.Domain.Autor.Entity
+namespace b00kies.src.Domain.Generos.Entities
 {
-    public class Autor
+    public class Genero
     {
         public virtual int Id { get; private set; }
         public virtual string Nome { get; private set; }
         public virtual bool Ativo { get; private set; }
 
-        protected Autor()
+        protected Genero()
         {
 
         }
 
-        public Autor(string nome)
+        public Genero(string nome)
         {
             SetNome(nome);
             Ativar();
@@ -42,5 +42,6 @@ namespace b00kies.src.Domain.Autor.Entity
         {
             Ativo = false;
         }
+        
     }
 }

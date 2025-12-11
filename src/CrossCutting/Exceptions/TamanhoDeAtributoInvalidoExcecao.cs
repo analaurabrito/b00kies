@@ -14,6 +14,9 @@ namespace b00kies.src.CrossCutting.Exceptions
         public TamanhoDeAtributoInvalidoException(string atributo, int? tamanhoMinimo, int? tamanhoMaximo) : base(MontaMensagemErro(atributo, tamanhoMinimo, tamanhoMaximo))
         {
         }
+        public TamanhoDeAtributoInvalidoException(string atributo, int tamanhoMinimo) : base(MontaMensagemErro(atributo, tamanhoMinimo, null))
+        {
+        }
         private static string MontaMensagemErro(string atributo, int? tamanhoMinimo, int? tamanhoMaximo)
         {
             StringBuilder sb = new("Tamanho do campo " + atributo + " inválido.");
