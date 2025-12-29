@@ -9,7 +9,7 @@ namespace b00kies.src.Domain.Progressos.Entities
         public virtual HistoricoLeitura HistoricoLeitura { get; protected set; }
         public virtual DateTime DataRegistro { get; protected set; }
         public virtual int PaginasLidas { get; protected set; }
-        public virtual Boolean Ativo { get; protected set; }
+        public virtual bool Ativo { get; protected set; }
 
         protected Progresso()
         {

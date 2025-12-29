@@ -8,6 +8,7 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="FluentNHibernate" Version="3.4.1" />
     <PackageReference Include="Nhibernate" Version="5.6.0" />
   </ItemGroup>
 
