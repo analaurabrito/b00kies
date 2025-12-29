@@ -1,14 +1,14 @@
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
+using b00kies.src.Domain.HistoricosLeituras.Enums;
 
 namespace b00kies.src.Domain.HistoricosLeituras.Entities
 {
     public class HistoricoLeitura
     {
-        public virtual int Id { get; private set; }
-        public virtual Livro Livro { get; private set; }
-        
+        public virtual int Id { get; protected set; }
+        public virtual Livro Livro { get; protected set; }
+        public virtual DateTime DataInicio { get; protected set; }
+        public virtual DateTime DataTermino { get; protected set; }
+        public virtual StatusLeituraEnum StatusLeitura { get; protected set; }
+        public virtual Boolean Ativo { get; protected set; }
     }
 }
