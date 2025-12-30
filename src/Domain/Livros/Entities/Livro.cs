@@ -1,6 +1,7 @@
 using b00kies.src.CrossCutting.Exceptions;
 using b00kies.src.Domain.Autores.Entities;
 using b00kies.src.Domain.Editoras.Entities;
+using b00kies.src.Domain.Livros.Enums;
 
 namespace b00kies.src.Domain.Livros.Entities
 {
@@ -14,6 +15,7 @@ namespace b00kies.src.Domain.Livros.Entities
         public virtual decimal Avaliação { get; private set; }
         public virtual bool Favoritado { get; private set; }
         public virtual bool NaEstante { get; private set; }
+        public virtual StatusLeituraEnum StatusLeitura { get; private set; }
         public virtual string Blurb { get; private set; }
         public virtual bool Ativo { get; private set; }
 
